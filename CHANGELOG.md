@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.0.6 — 2026-11-07
+
+- **New look:** the Home page and Video Club use a darker, cleaner style. Video Club titles show on 2 lines so more
+  of each name fits, and the detail panel is narrower. In the details, Up from the first button scrolls long
+  descriptions and cast.
+- **Video Club search:** a new layout with 9 bigger results; the highlighted one shows its whole name on 2 lines.
+  The empty and "No matches" pages explain what to do, and a portal error is no longer shown as "No matches".
+- **Live TV:** ☰ now opens with **Search all live TV** first, then Favourite, Sort and Back to now.
+- **Voice search:** search no longer gets stuck on "Listening…" and hiding what you typed; the app asks for the
+  microphone only once.
+- **Fixes:** changing channels quickly always plays the last one picked; Video Club keeps its place when you go
+  back from a title; Continue Watching finds episodes past the first page; old search results no longer appear
+  for a new search; failed Video Club or Series loads retry once, then offer "Press Select to retry".
+
 ## 1.0.5 — 2026-11-01
 
 - **Voice search:** in Live TV or Video Club search, hold the mic button on the remote and speak. The words are
