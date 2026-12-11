@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7 — 2026-12-10
+
+- **Privacy updates.**
+
 ## 1.0.6 — 2026-11-07
 
 - **New look:** the Home page and Video Club use a darker, cleaner style. Video Club titles show on 2 lines so more
