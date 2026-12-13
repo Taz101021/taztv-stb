@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.8 — 2026-12-13
+
+- **Watch Later:** in Video Club, hold Select on a movie or show to save it for later. Saved titles are in
+  **◆ Watch Later** in the Video Club list on Home. Once you've watched a title for 1 minute, it moves to Continue
+  Watching.
+- **Settings, grouped:** the Settings list is shorter. It now has five groups (Channels & movies, Remote & voice,
+  Portal & account, Help & updates, Troubleshooting), each opening its own page, plus **Restart app** on its own.
+  Portal & account also shows when your account expires.
+
 ## 1.0.7 — 2026-12-10
 
 - **Privacy updates.**
