@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.8.1 — 2026-12-13
+
+- **Watch Later from search:** in Video Club search, hold Select on a result to save it to Watch Later (or remove it).
+  Saved titles are marked ◆ WATCH LATER in the results.
+- **How to use TazTv:** a short video tour of the app, in **Settings → Updates & tutorial** (this group was called
+  Help & updates).
+- **Generate a new MAC:** the Random MAC button in Portal settings is now **Generate a new MAC**. If a MAC is already
+  set, it asks "Are you sure?" first, so it can't be replaced by accident.
+
 ## 1.0.8 — 2026-12-13
 
 - **Watch Later:** in Video Club, hold Select on a movie or show to save it for later. Saved titles are in
