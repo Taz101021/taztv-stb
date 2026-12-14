@@ -26,7 +26,7 @@ Also works on Android TV / Google TV boxes (Android 7.1 or later), including rem
 (see below).
 
 ## Updating
-From 1.0.1 on: **Settings → Help & updates → Check for updates** downloads and installs the new version over the old one; your portal,
+From 1.0.1 on: **Settings → Updates & tutorial → Check for updates** (called Help & updates in 1.0.8) downloads and installs the new version over the old one; your portal,
 favourites and settings stay. The first time, Fire TV asks you to allow TazTv to install apps: turn it on, press Back,
 then Install. TazTv also checks once a day and shows a note on Home when an update is out.
 On 1.0.0, install 1.0.1 once with the Downloader link above (no need to uninstall first).
@@ -34,7 +34,7 @@ On 1.0.0, install 1.0.1 once with the Downloader link above (no need to uninstal
 ## First-time setup
 TazTv STB opens on **Portal settings**:
 1. Enter your **portal URL** (from your provider).
-2. **New box:** press **Random MAC**, then give that MAC address to your provider so they can register it.
+2. **New box:** press **Generate a new MAC**, then give that MAC address to your provider so they can register it.
    **Moving from STBEmu:** copy the MAC (and, if your provider needs them, the STB model, serial number and
    device IDs) from your STBEmu profile.
 3. Press **Save**, then press Back to Home and choose **Settings → Restart app**. Each MAC works on one device at a time.
@@ -45,7 +45,7 @@ Later, Portal settings is in **Settings → Portal & account**.
 | Key | Does |
 |---|---|
 | D-pad / Select | Move / open, watch |
-| Hold Select | Add to favourites (guide), save to Watch Later (Video Club), remove from Continue Watching or Watch Later |
+| Hold Select | Add to favourites (guide), save to Watch Later (Video Club and its search), remove from Continue Watching or Watch Later |
 | ☰ Menu | Quick Actions: favourites, audio, subtitles, aspect ratio, sleep timer (replaces the MAG colour keys) |
 | ▶❚❚ | Search, resume, pause |
 | Hold 🎤 (in Search) | Voice search: speak a channel or title, let go. Recognised on the TV, nothing is sent anywhere. Off in Settings → Remote & voice |
