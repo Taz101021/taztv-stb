@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.8.1 — 2026-12-13
+## 1.0.9 — 2026-12-13
 
 - **Watch Later from search:** in Video Club search, hold Select on a result to save it to Watch Later (or remove it).
   Saved titles are marked ◆ WATCH LATER in the results.
