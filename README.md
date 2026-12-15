@@ -63,6 +63,16 @@ Settings → Remote & voice → Remote control):
 
 Parental PIN: **0000** until you change it in Settings → Channels & movies → Parental PIN.
 
+## Sports today
+Live scores on Home, off until you turn it on in **Settings → Sports**. Scores are powered by
+[SportScore](https://sportscore.com) (NBA, soccer, cricket, tennis) and the NHL's and MLB's public score feeds. No account
+or key is needed, and nothing about you or your portal is sent.
+- **Ticker** under the Home header: red LIVE with the score and clock, blue start time, green FINAL. Favourite teams'
+  games go first, in red.
+- **Live TV → Live sports now:** games on now or starting within 2 hours, each with the channels showing it.
+- **Settings → Sports:** leagues to follow, favourite teams (with **Only show favourite teams**) and what the ticker shows.
+  **Video tutorial** there shows how it all works.
+
 ## Changes
 See [CHANGELOG.md](CHANGELOG.md).
 
