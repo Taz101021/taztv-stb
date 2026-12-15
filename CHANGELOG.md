@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.1.0 — 2026-12-14
+
+- **Sports today** (off until you turn it on in **Settings → Sports**): live scores in a ticker under the Home header.
+  Red LIVE with the score and clock, a blue box with the start time, green FINAL. Each league has its own colour.
+  Scores are powered by SportScore (NBA, soccer, cricket, tennis) and the NHL's and MLB's own feeds; nothing about
+  you or your portal is sent.
+- **Live sports now:** in the Live TV list, every game on now or starting within 2 hours, with the channels showing
+  it listed under it. ▲▼ to pick a channel, Select to watch.
+- **Leagues and favourite teams:** tick the leagues you follow, star your teams (their games go first, in red), and
+  choose **Only show favourite teams** to hide everyone else's games. **Ticker shows** picks Live + next 3,
+  Live + all coming up, or Live, coming up and finals.
+- **Sports today tutorial:** a 2-minute video in Settings → Sports → Video tutorial, and in Settings → Updates &
+  tutorial, which now has Updates and Tutorials sections.
+
 ## 1.0.9 — 2026-12-13
 
 - **Watch Later from search:** in Video Club search, hold Select on a result to save it to Watch Later (or remove it).
