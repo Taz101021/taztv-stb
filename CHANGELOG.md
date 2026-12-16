@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.1 — 2026-12-15
+
+- **Continue Watching keeps your shows:** playing the next episode for less than a minute no longer makes the whole
+  show disappear from Continue Watching. Shows that this had hidden come back.
+- **Live sports now:** your favourite teams' games are listed first, among the live games and among those coming up.
+- **Favourite teams:** the YOUR TEAMS row shows each team's league (for example ★ NBA and ★ NHL), so teams with the
+  same short name can be told apart.
+- **Faster:** the TV Guide fills its rows about 3 times faster; the small live preview plays at most 720p, so it
+  starts sooner; sports schedules are kept for a day, so the ticker fills straight away after a restart or an update.
+
 ## 1.1.0 — 2026-12-14
 
 - **Sports today** (off until you turn it on in **Settings → Sports**): live scores in a ticker under the Home header.
