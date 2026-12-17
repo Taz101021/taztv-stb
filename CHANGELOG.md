@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.3.0 — 2026-12-17
+
+- **New look on every page:** a dark navy background with soft purple and blue glows, see-through "glass" lists and
+  cards, and a lavender focus ring with a glow instead of amber. Key hints at the bottom are small chips.
+- **Home:** glass tiles with a soft colour, the date and your subscription's expiry in the header, game cards with
+  team logos, and a "● Live Now" label on the My Sports tile while a game is on. The Resume bar is now one line:
+  press Play/Pause to go back to Live TV.
+- **My Sports:** team logos on every game, solid coloured tags for LIVE, FINAL and start times, and each league in its
+  own colour (NBA orange, NHL blue, MLB purple, NFL tan, UFC rose, F1 teal), also in the page list on the left.
+  Your teams get a yellow ★.
+- **A game's channels:** taller rows with the team's logo on its own channel, the score with both logos above them,
+  and the preview on a glass card.
+- **TV Guide:** glass rows with a coloured initials tile per channel, the focused programme in purple with a LIVE tag,
+  and the current time above the NOW line.
+- **Video Club:** rounded posters with a CAM, 4K or HD tag in the corner, a purple Play button and a see-through
+  description panel.
+
 ## 1.2.0 — 2026-12-16
 
 - **My Sports** replaces the scrolling sports ticker. Turn it on with **Sports today** in **Settings → My Sports**.
