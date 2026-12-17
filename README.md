@@ -66,9 +66,10 @@ Parental PIN: **0000** until you change it in Settings → Channels & movies →
 ## My Sports
 Your sports on Home, off until you turn on **Sports today** in **Settings → My Sports**. Scores are powered by
 [SportScore](https://sportscore.com) (NBA, soccer, cricket, tennis), the NHL's and MLB's public score feeds and ESPN
-(NFL scores, UFC and F1 schedules). No account or key is needed, and nothing about you or your portal is sent.
-- **Home cards:** your favourite teams' games that day, and UFC and F1 from 3 days before. Red LIVE with the score,
-  blue start time, green FINAL.
+(NFL scores, UFC and F1 schedules); team logos come from ESPN. No account or key is needed, and nothing about you or
+your portal is sent.
+- **Home cards:** your favourite teams' games that day, and UFC and F1 from 3 days before, with team logos. Red LIVE
+  with the score, blue start time, green FINAL, and each league in its own colour.
 - **My Sports tab** (the My Sports tile on Home): ● Live now, ★ My teams and a page for each league you follow.
   Select on a game lists the channels showing it.
 - **Settings → My Sports:** leagues to follow and favourite teams. **Video tutorial** there shows how it all works.
