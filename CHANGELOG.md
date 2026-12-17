@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.4.1 — 2026-12-17
+
+- **Game cards show their sport:** each card on My Sports and Home is tinted in its league's colour (NHL blue, NBA
+  orange, NFL tan, UFC rose, F1 teal), as see-through glass with a soft shine at the top.
+- **Glassier Home:** soft coloured light behind the tiles (blue, purple, red) and a glass shine on each tile.
+- **Lavender everywhere:** the last amber touches are now lavender: progress bars, the search headings and scroll bar,
+  Watch Later bookmarks, the Leagues ticks, and the headings and ticks in Settings. Warnings and favourite stars stay amber.
+- **Easier-to-read poster tags:** the CAM, 4K and HD tags and the Watch Later bookmark sit on a darker corner, so they
+  stand out on bright posters.
+- **Favourite teams:** the page now says your teams' games show "with a ★".
+
 ## 1.4.0 — 2026-12-17
 
 - **Game cards as a scoreboard:** each team on its own side with its logo and score, and the day ("Tonight") or the
