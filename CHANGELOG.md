@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.3.1 — 2026-12-17
+
+- **My Sports, one card per game:** a game could show twice, once live with the score and once as "coming up". It now
+  shows once, with the latest state.
+- **Live now:** UFC and F1 show there only while they're live. Their next events are still on the UFC and F1 pages
+  and on the Home cards.
+- **Settings → My Sports:** the Leagues and Favourite teams texts match the new look ("Only these show on Home and in
+  My Sports", "with a ★").
+
 ## 1.3.0 — 2026-12-17
 
 - **New look on every page:** a dark navy background with soft purple and blue glows, see-through "glass" lists and
