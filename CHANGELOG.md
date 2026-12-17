@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.4.0 — 2026-12-17
+
+- **Game cards as a scoreboard:** each team on its own side with its logo and score, and the day ("Tonight") or the
+  score dash in the middle. The live clock and your-team ★ move to the top right. On My Sports and on Home.
+- **UFC and F1 cards** grow to fit the whole event name, on up to two lines.
+- **12-hour clock:** every time in the app shows AM/PM ("9:44 AM", "SAT JAN 16 · 7:00 PM").
+- **More of the screen used:** smaller margins on every page. The TV Guide shows 8 channels instead of 7, with wider
+  boxes and full channel names.
+- **TV Guide:** the NOW line sits behind the programme names, and boxes too small for a word stay empty instead of
+  showing "…".
+- **Home:** the category list is a frosted panel with the chosen row as a white pill; the update notice sits in the
+  header between TazTV and the date; the Video Club tile shows what's waiting ("9 to continue · 2 saved"); the My
+  Sports tile is red.
+
 ## 1.3.1 — 2026-12-17
 
 - **My Sports, one card per game:** a game could show twice, once live with the score and once as "coming up". It now
