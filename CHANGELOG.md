@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.2.0 — 2026-12-16
+
+- **My Sports** replaces the scrolling sports ticker. Turn it on with **Sports today** in **Settings → My Sports**.
+  - **Home:** up to 4 game cards under the header: your favourite teams' games that day, and UFC and F1 from 3 days
+    before the event. Live games come first.
+  - **My Sports tile and tab:** a new Home tile (Live TV · Video Club · My Sports · Settings). Select opens the tab:
+    ● Live now, ★ My teams and a page for each league you follow, with games grouped Live, Later today and Final.
+    Select on a game lists the channels showing it.
+  - The ticker, **Ticker shows**, **Only show favourite teams** and **Live sports now** in the Live TV list are gone.
+- **More sports:** NFL scores, the UFC schedule (next events, no scores) and the F1 schedule (practice, qualifying,
+  sprint and race).
+- **Better channel matching for games:** NHL games now find each team's own channel and the right networks
+  (Sportsnet, TVA Sports, Prime Video), and no longer pick unrelated channels with similar names. Upcoming games show
+  what's on the channel NEXT.
+- **Video Club, bigger posters:** 5 across and 2 rows, about twice as big, with each name under its poster on up to
+  two lines. The description panel keeps its full text.
+- **Wider Home pop-ups:** the Live TV and Video Club category lists are wider, so long category names aren't cut off.
+- **My Sports tutorial:** the video in Settings → My Sports → Video tutorial is redone for the new layout.
+
 ## 1.1.1 — 2026-12-15
 
 - **Continue Watching keeps your shows:** playing the next episode for less than a minute no longer makes the whole
