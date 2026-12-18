@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.2 — 2026-12-17
+
+- **My Sports scores stay current:** opening Home or My Sports always fetches fresh scores, so a game that has
+  started no longer shows as "Tonight" when you come back from watching something.
+- **Steadier score updates:** a score request that hangs is dropped after 20 seconds, so it can't stop the scores
+  updating for the rest of the evening.
+- **Easier-to-see team logos:** each logo sits on a soft light circle, so dark ones stand out on the cards.
+
 ## 1.4.1 — 2026-12-17
 
 - **Game cards show their sport:** each card on My Sports and Home is tinted in its league's colour (NHL blue, NBA
