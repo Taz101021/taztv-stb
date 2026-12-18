@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.5.1 — 2026-12-18
+
+- **Search:** after ☰ Clear, a key on the keyboard is lit again and the footer shows the keyboard keys.
+- **Continue Watching:** after watching a title, the focus stays on it when it moves to the top of the list.
+- **TV Guide:** after changing channels with ▲▼ in the player, Back lands on the channel you were watching.
+- **Movie player:** the "Loading…" message no longer hides behind the rewind / forward badge.
+- **Video Club:** the clock no longer jumps left while "Added to Watch Later" shows.
+- **Health & usage › Playback:** shows a realistic bitrate for movies, and skipping forward or back no longer
+  counts as a pause (skips are shown separately).
+
 ## 1.5.0 — 2026-12-18
 
 - **Weather and clocks on Home:** a big clock with the date, sunrise and sunset and the moon, and the weather now,
