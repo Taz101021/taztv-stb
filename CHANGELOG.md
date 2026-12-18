@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.5.0 — 2026-12-18
+
+- **Weather and clocks on Home:** a big clock with the date, sunrise and sunset and the moon, and the weather now,
+  for the next 6 hours and the next 3 days, with air quality and UV. They sit just above the tiles and fade while a
+  tile's list is open; the list hides after 8 seconds so the panels show in full (any key brings it back).
+- **Your city, found for you:** the weather city is worked out from your internet connection the first time (and
+  only used if it's in your TV's time zone), or pick any city yourself.
+- **Settings → Home screen:** turn weather and clocks on or off, pick the weather city, °C or °F, and add a second
+  clock for any city.
+- **Home shows nothing about what you watched:** the footer has a daily remote tip instead of the last channel, and
+  the Video Club tile says "Movies · Series".
+- **Fix:** turning on My Sports could close the app on older Fire TVs (Fire OS 6). Fire OS 6 now gets the weather
+  and clocks too.
+
 ## 1.4.2 — 2026-12-17
 
 - **My Sports scores stay current:** opening Home or My Sports always fetches fresh scores, so a game that has
