@@ -65,7 +65,7 @@ Parental PIN: **0000** until you change it in Settings → Channels & movies →
 
 ## Weather and clocks on Home
 Above the tiles, Home shows a big clock (with the date, sunrise and sunset, the moon and an optional second clock for
-any city) and the weather: now, the next 6 hours, the next 3 days, air quality and UV. Weather is from
+any city) and the weather: now, today's high and low, wind, rain or snow, air quality and UV, and the next 5 days. Weather is from
 [Open-Meteo](https://open-meteo.com) (free, no account or key). If you haven't picked a city, TazTv asks
 [freeipapi.com](https://freeipapi.com) once for the city of your internet connection and uses it only if it's in
 your TV's time zone; otherwise it uses the city your TV's time zone is named after. Nothing about you or your portal

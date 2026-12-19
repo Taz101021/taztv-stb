@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.5.2 — 2026-12-19
+
+- **Bigger weather on Home:** the clock panel takes only the room it needs and the weather gets the rest. Today's
+  details now include the high and low, wind, the chance and amount of rain or snow, air quality and UV, with a
+  one-line outlook for the next 12 hours ("Rain from 4 PM").
+- **5-day forecast:** five day tiles with high / low, the chance of rain or snow and the expected amount (mm of rain
+  or cm of snow; inches with °F), with coloured icons: yellow sun, grey clouds, blue rain.
+- **Calmer reconnects when the portal refuses your connection** (for example after switching VPN location): the app
+  tries again gently on its own, shows a plain message suggesting another VPN location, and the screen reloads by
+  itself once the portal lets you back in. Health › Problems shows one entry for it instead of many.
+
 ## 1.5.1 — 2026-12-18
 
 - **Search:** after ☰ Clear, a key on the keyboard is lit again and the footer shows the keyboard keys.
