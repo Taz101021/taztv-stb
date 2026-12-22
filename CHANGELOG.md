@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.5.3 — 2026-12-21
+
+- **Live TV comes back by itself:** when your internet drops, the player keeps trying for a few minutes and carries
+  on when the connection returns. If it gives up, press Select to try again.
+- **Movies and episodes:** the player closes at the end instead of freezing on the last picture, and the title counts
+  as watched. If the connection drops, or the stream stops early, it tries to carry on from the same place.
+- **Faster reconnect after changing VPN location:** if the portal refused your connection, the app tries again as soon
+  as it notices the change.
+- **Parental PIN:** leaving the app now also closes any PIN-protected screen, so it opens on Home next time.
+- **Fewer logins:** the app limits how often it logs in when the portal has problems, and no longer waits minutes for a
+  portal that doesn't answer.
+- **Channel lists:** an empty reply from the portal no longer replaces your saved list.
+- **TV Guide:** programmes stay up to date when the guide is left open for hours.
+- **Clear cache and Diagnostics:** the app no longer logs in twice afterwards.
+
 ## 1.5.2 — 2026-12-19
 
 - **Bigger weather on Home:** the clock panel takes only the room it needs and the weather gets the rest. Today's
