@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.4 — 2026-12-23
+
+- **Old games no longer stay on Home:** a game that ended while the TV was asleep could still show as live the next
+  day. The app now keeps checking a live game until it's over.
+- **Fresh scores when you come back:** opening the app after the TV was asleep, or after using another app, checks the
+  scores right away.
+- **Home:** the date, wind, rain and UV are no longer cut off when the text is long.
+
 ## 1.5.3 — 2026-12-21
 
 - **Live TV comes back by itself:** when your internet drops, the player keeps trying for a few minutes and carries
