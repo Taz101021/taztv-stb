@@ -46,7 +46,7 @@ Later, Portal settings is in **Settings → Portal & account**.
 |---|---|
 | D-pad / Select | Move / open, watch |
 | Hold Select | Add to favourites (guide), save to Watch Later (Video Club and its search), remove from Continue Watching or Watch Later |
-| ☰ Menu | Quick Actions: favourites, audio, subtitles, aspect ratio, sleep timer (replaces the MAG colour keys) |
+| ☰ Menu | Quick Actions: favourites, audio, subtitles, aspect ratio (replaces the MAG colour keys) |
 | ▶❚❚ | Search, resume, pause |
 | Hold 🎤 (in Search) | Voice search: speak a channel or title, let go. Recognised on the TV, nothing is sent anywhere. Off in Settings → Remote & voice |
 | ◀◀ ▶▶ | Change page / day in lists; seek in movies |
@@ -78,7 +78,7 @@ Your sports on Home, off until you turn on **Sports today** in **Settings → My
 your portal is sent.
 - **Home cards:** your favourite teams' games that day, and UFC and F1 from 3 days before, with team logos. Red LIVE
   with the score, blue start time, green FINAL, and each league in its own colour.
-- **My Sports tab** (the My Sports tile on Home): ● Live now, ★ My teams and a page for each league you follow.
+- **My Sports tab** (the My Sports tile on Home): ● Today's lineup, ★ My teams and a page for each league you follow.
   Select on a game lists the channels showing it.
 - **Settings → My Sports:** leagues to follow and favourite teams. **Video tutorial** there shows how it all works.
 

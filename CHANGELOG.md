@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.5.5 — 2026-12-30
+
+- **Search covers all of Live TV** from Favourites and every category; it used to look only through the list you were in.
+- **Sleep timer removed** from Quick Actions in the player.
+- **Live games say more:** NHL, NFL and NBA show the period or quarter and the time left in it ("1st 08:49 left"), and
+  "End of 1st" once it's over. MLB shows the half and the inning ("Top of 5th", "Bottom of 9th").
+- **My Sports:** the "Live now" page is now "Today's lineup", and its number shows how many games are live out of all
+  of them ("1/11").
+
 ## 1.5.4 — 2026-12-23
 
 - **Old games no longer stay on Home:** a game that ended while the TV was asleep could still show as live the next
